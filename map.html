@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1282fcec14a06f0f737feff1d36e77a3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1282fcec14a06f0f737feff1d36e77a3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1282fcec14a06f0f737feff1d36e77a3 = L.map(
+                "map_1282fcec14a06f0f737feff1d36e77a3",
+                {
+                    center: [56.7800076, 60.7873587],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_016f77cbf799be8d7d54f673a1d42f60 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_016f77cbf799be8d7d54f673a1d42f60.addTo(map_1282fcec14a06f0f737feff1d36e77a3);
+        
+    
+            var marker_be8a1b3ae49f45763843fee040e0860b = L.marker(
+                [59.9724416, 30.3234217],
+                {
+}
+            ).addTo(map_1282fcec14a06f0f737feff1d36e77a3);
+        
+    
+            var icon_bda8dcc5c33842c4ef2d4ea9fa373c59 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_408050c4c790048f9b1b2452f379f90e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a72d80dfd3d898ca67731fd8b42047c2 = $(`<div id="html_a72d80dfd3d898ca67731fd8b42047c2" style="width: 100.0%; height: 100.0%;">         <b>«Над нами многие подсмеивались» 95 лет назад родился советский физик, получивший Нобелевскую премию.</b><br>         📍 Санкт-Петербург, ЛЭТИ<br>         🕐 2024-12-13<br>         <a href="https://lenta.ru/articles/2024/12/13/alferov/" target="_blank">Читать</a>         </div>`)[0];
+                popup_408050c4c790048f9b1b2452f379f90e.setContent(html_a72d80dfd3d898ca67731fd8b42047c2);
+            
+        
+
+        marker_be8a1b3ae49f45763843fee040e0860b.bindPopup(popup_408050c4c790048f9b1b2452f379f90e)
+        ;
+
+        
+    
+    
+            marker_be8a1b3ae49f45763843fee040e0860b.bindTooltip(
+                `<div>
+                     «Над нами многие подсмеивались» 95 лет назад родил
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be8a1b3ae49f45763843fee040e0860b.setIcon(icon_bda8dcc5c33842c4ef2d4ea9fa373c59);
+            
+    
+            var marker_de9adec15cc76ce7fb997304c44f8ec7 = L.marker(
+                [55.7629749, 37.608354],
+                {
+}
+            ).addTo(map_1282fcec14a06f0f737feff1d36e77a3);
+        
+    
+            var icon_3dbaf7dd438de23871678e119c54d4aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98537b47cf12337cf52bd2635df4e094 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b21afb7a2768452703d8cec98d4b81f = $(`<div id="html_8b21afb7a2768452703d8cec98d4b81f" style="width: 100.0%; height: 100.0%;">         <b>Пожар в центре Москвы</b><br>         📍 Москва, Тверская улица, 10<br>         🕐 2024-01-15<br>         <a href="https://example.com/news2" target="_blank">Читать</a>         </div>`)[0];
+                popup_98537b47cf12337cf52bd2635df4e094.setContent(html_8b21afb7a2768452703d8cec98d4b81f);
+            
+        
+
+        marker_de9adec15cc76ce7fb997304c44f8ec7.bindPopup(popup_98537b47cf12337cf52bd2635df4e094)
+        ;
+
+        
+    
+    
+            marker_de9adec15cc76ce7fb997304c44f8ec7.bindTooltip(
+                `<div>
+                     Пожар в центре Москвы
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_de9adec15cc76ce7fb997304c44f8ec7.setIcon(icon_3dbaf7dd438de23871678e119c54d4aa);
+            
+    
+            var marker_6905ae96038905327eaa0bba81248fc5 = L.marker(
+                [56.7800076, 60.7873587],
+                {
+}
+            ).addTo(map_1282fcec14a06f0f737feff1d36e77a3);
+        
+    
+            var icon_06499a6e237dc11c9afedef24c172f10 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c0ea5e8c062fc9904274cdffd94402b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37cc717fcd60ecc0b258d2db12e4f6a7 = $(`<div id="html_37cc717fcd60ecc0b258d2db12e4f6a7" style="width: 100.0%; height: 100.0%;">         <b>Авария на трассе М-5</b><br>         📍 Екатеринбург, Сибирский тракт, 25<br>         🕐 2024-01-16<br>         <a href="https://example.com/news3" target="_blank">Читать</a>         </div>`)[0];
+                popup_3c0ea5e8c062fc9904274cdffd94402b.setContent(html_37cc717fcd60ecc0b258d2db12e4f6a7);
+            
+        
+
+        marker_6905ae96038905327eaa0bba81248fc5.bindPopup(popup_3c0ea5e8c062fc9904274cdffd94402b)
+        ;
+
+        
+    
+    
+            marker_6905ae96038905327eaa0bba81248fc5.bindTooltip(
+                `<div>
+                     Авария на трассе М-5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6905ae96038905327eaa0bba81248fc5.setIcon(icon_06499a6e237dc11c9afedef24c172f10);
+            
+</script>
+</html>
